@@ -1,0 +1,16 @@
+"counterValue" = "Counter value: %d";
+"demoHeroTitle" = "SwiftGen, typed and visible";
+"demoNavigationTitle" = "SwiftGen Showcase";
+"demoSubtitle" = "This sample uses generated wrappers for colors, images, localized strings, custom fonts, and storyboard scenes across SwiftUI and UIKit.";
+"fontShowcaseBody" = "The bundled fonts are registered once at launch, then reused through generated FontFamily accessors.";
+"fontShowcaseHeadline" = "Bebas Neue for hero copy";
+"fontShowcaseTitle" = "Custom fonts via SwiftGen";
+"swiftuiButton" = "Increment Counter";
+"swiftuiCardBody" = "The image, colors, and typography all come from generated APIs, so the demo stays compiler-safe as resources evolve.";
+"swiftuiCardTitle" = "SwiftUI screen with generated assets and fonts";
+"tabSwiftui" = "SwiftUI";
+"tabUIKit" = "UIKit";
+"uikitBody" = "This tab is instantiated through StoryboardScene and styled with FontFamily, so UIKit gets the same typed resource access.";
+"uikitButton" = "Reload With SwiftGen";
+"uikitCardTitle" = "UIKit screen from generated storyboard scene";
+"uikitTitle" = "Storyboard Demo";

@@ -1,0 +1,53 @@
+#xcassets:
+#  inputs:
+#    - SwiftGenShowcase/Resources/Assets.xcassets
+#  outputs:
+#    - templateName: swift5
+#      output: SwiftGenShowcase/Generated/Assets+SwiftGen.swift
+#
+#strings:
+#  inputs:
+#    - SwiftGenShowcase/Resources/Localization/en.lproj/Localizable.strings
+#  outputs:
+#    - templateName: structured-swift5
+#      output: SwiftGenShowcase/Generated/Strings+SwiftGen.swift
+# Paths are relative to this file
+# SwiftGen Configuration for SwiftUI + UIKit hybrid project
+# Project root: SwiftGenShowcase/
+# SwiftGen configuration for SwiftUI + UIKit hybrid project
+
+# SwiftGen configuration for SwiftUI + UIKit hybrid project
+# Target iOS 18 / Swift 6 style
+
+xcassets:
+  inputs:
+    - SwiftGen/Resources/Assets.xcassets
+  outputs:
+    - templateName: swift5
+      output: SwiftGen/Generated/Assets+SwiftGen.swift
+      params:
+        forceProvidesNamespaces: true
+
+strings:
+  inputs:
+    - SwiftGen/Resources/Localization
+  outputs:
+    - templateName: structured-swift5
+      output: SwiftGen/Generated/Strings+SwiftGen.swift
+      params:
+        fallback: en
+        forceProvidesNamespaces: true
+
+fonts:
+  inputs:
+    - SwiftGen/Resources/Fonts
+  outputs:
+    - templateName: swift5
+      output: SwiftGen/Generated/Fonts+SwiftGen.swift
+
+ib:
+  inputs:
+    - SwiftGen/Resources/Storyboards
+  outputs:
+    - templateName: scenes-swift5
+      output: SwiftGen/Generated/Storyboards+SwiftGen.swift
