@@ -70,8 +70,11 @@ struct ContentView: View {
   private var resourceCard: some View {
     VStack(alignment: .leading, spacing: 16) {
       Asset.swiftGenMark.swiftUIImage
+            .renderingMode(.template)
+
         .resizable()
         .scaledToFit()
+        .foregroundStyle(Asset.accent.swiftUIColor)
         .frame(width: 96, height: 96)
 
       Text(L10n.swiftuiCardTitle)
